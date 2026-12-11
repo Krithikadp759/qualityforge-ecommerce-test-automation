@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TestPro QA Suite" parallel="false">
+ <test name="SauceDemo Regression Tests">
+  <classes>
+   <class name="com.testpro.tests.LoginTests"/>
+   <class name="com.testpro.tests.CartTests"/>
+   <class name="com.testpro.tests.CheckoutTests"/>
+  </classes>
+ </test>
+</suite>

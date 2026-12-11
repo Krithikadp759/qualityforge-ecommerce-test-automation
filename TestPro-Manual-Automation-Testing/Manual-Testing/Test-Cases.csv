@@ -1,0 +1,13 @@
+Test Case ID,Module,Scenario,Preconditions,Steps,Test Data,Expected Result,Actual Result,Status,Priority
+TC001,Login,Valid login,Login page open,"Enter username and password; click Login","standard_user / secret_sauce",Inventory page is displayed,,"Not Run",High
+TC002,Login,Invalid password,Login page open,"Enter valid username and wrong password; click Login","standard_user / wrong_password",Relevant error message is displayed,,"Not Run",High
+TC003,Login,Blank username,Login page open,"Leave username blank; enter password; click Login","Password: secret_sauce",Username-required message is displayed,,"Not Run",Medium
+TC004,Login,Blank password,Login page open,"Enter username; leave password blank; click Login","standard_user",Password-required message is displayed,,"Not Run",Medium
+TC005,Products,Product list visible,User logged in,"Open inventory page","standard_user",Product list and product details are displayed,,"Not Run",High
+TC006,Products,Sort by price low to high,User logged in,"Choose Price low to high","N/A",Products are sorted in ascending price order,,"Not Run",Medium
+TC007,Cart,Add product,User logged in,"Click Add to cart on a product","First listed product",Cart badge increments and product appears in cart,,"Not Run",High
+TC008,Cart,Remove product,One item in cart,"Click Remove","Selected product",Product is removed and badge updates,,"Not Run",Medium
+TC009,Checkout,Valid checkout details,One item in cart,"Checkout; enter first name, last name, postal code; continue","Test / User / 560001",Order overview is displayed,,"Not Run",High
+TC010,Checkout,Complete order,Order overview displayed,"Click Finish","N/A",Order confirmation is displayed,,"Not Run",High
+TC011,Checkout,Blank first name,Checkout information page open,"Leave first name blank; fill remaining fields; continue"," / User / 560001",Validation message is displayed,,"Not Run",Medium
+TC012,Logout,Logout,User logged in,"Open menu; click Logout","N/A",Login page is displayed,,"Not Run",Medium

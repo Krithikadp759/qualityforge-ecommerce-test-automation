@@ -1,16 +1,26 @@
-# QualityForge – E-Commerce Manual & Automation Testing
+# 🧪 QualityForge – E-Commerce Manual & Automation Testing
 
-A comprehensive **Software Quality Assurance (QA) portfolio project** demonstrating Manual Testing and Automation Testing of an e-commerce application using **Java, Selenium WebDriver, TestNG, and Maven**.
+**A Software Quality Assurance portfolio project demonstrating Manual Testing and Automation Testing using Java, Selenium WebDriver, TestNG, and Maven.**
 
-QualityForge focuses on validating the complete e-commerce shopping journey, from user authentication to successful order confirmation, through structured manual test documentation and automated test execution.
+QualityForge validates the complete e-commerce shopping journey on the [SauceDemo](https://www.saucedemo.com/) practice application, from user authentication to successful order confirmation. It combines structured manual testing documentation with automated test scripts to demonstrate practical QA skills.
+
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Java-17-orange?logo=openjdk" />
+  <img src="https://img.shields.io/badge/Selenium-WebDriver-green?logo=selenium" />
+  <img src="https://img.shields.io/badge/TestNG-Testing-red" />
+  <img src="https://img.shields.io/badge/Maven-Build%20Tool-blue?logo=apachemaven" />
+  <img src="https://img.shields.io/badge/Testing-Manual%20%7C%20Automation-purple" />
+
+</p>
 
 ---
 
-## Project Overview
+## 📌 Project Overview
 
 | Category | Details |
 |---|---|
-| Application Under Test | [SauceDemo](https://www.saucedemo.com/) |
+| Application Under Test | SauceDemo |
 | Project Type | Manual Testing & Automation Testing |
 | Programming Language | Java 17 |
 | Automation Framework | Selenium WebDriver |
@@ -18,46 +28,69 @@ QualityForge focuses on validating the complete e-commerce shopping journey, fro
 | Design Pattern | Page Object Model (POM) |
 | Build Tool | Maven |
 | Reporting | ExtentReports |
+| Browser | Google Chrome |
 | Version Control | Git & GitHub |
 
-## Key Features
+## 🎯 Project Objectives
 
-- Designed and documented manual test scenarios and test cases.
-- Prepared test plans and bug report templates.
+- Understand and implement the Software Testing Life Cycle (STLC).
+- Design and document structured manual test scenarios and test cases.
+- Perform functional testing of e-commerce application features.
+- Automate important user workflows using Selenium WebDriver.
+- Implement the Page Object Model for maintainable automation scripts.
+- Execute test cases using TestNG and manage dependencies using Maven.
+- Generate HTML test execution reports using ExtentReports.
+- Capture screenshots as testing evidence.
+
+## ✨ Key Features
+
+### 📝 Manual Testing
+
+- Prepared a structured test plan.
+- Designed functional test scenarios and detailed test cases.
+- Created a reusable bug report template.
+- Documented application testing evidence using screenshots.
+- Covered product listing, shopping cart, checkout, and order confirmation.
+
+### 🤖 Automation Testing
+
 - Automated valid and invalid user login scenarios.
 - Automated product selection and add-to-cart functionality.
 - Automated end-to-end checkout workflows.
-- Implemented Page Object Model (POM) for maintainable automation scripts.
-- Integrated ExtentReports for HTML test execution reports.
-- Captured application screenshots as manual testing evidence.
+- Implemented Page Object Model (POM).
+- Used TestNG for test execution and organization.
+- Integrated ExtentReports for HTML test reporting.
+- Used WebDriverManager for browser driver management.
 
----
+## 📸 Application Screenshots
 
-## Application Screenshots
-
-The following screenshots demonstrate the application's complete shopping workflow.
+The following screenshots demonstrate the complete shopping workflow tested in QualityForge.
 
 ### A. Login Page
+
 ![Login Page](Screenshots/A%20login-page.png)
 
 ### B. Products Page
+
 ![Products Page](Screenshots/B%20products-page.png)
 
 ### C. Shopping Cart
+
 ![Shopping Cart](Screenshots/C%20cart-page.png)
 
 ### D. Checkout Information
+
 ![Checkout Information](Screenshots/D%20checkout-info-page.png)
 
 ### E. Checkout Overview
+
 ![Checkout Overview](Screenshots/E%20checkout-overview-page.png)
 
 ### F. Order Confirmation
+
 ![Order Confirmation](Screenshots/F%20order-confirmation.png)
 
----
-
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -67,11 +100,9 @@ The following screenshots demonstrate the application's complete shopping workfl
 | Maven | Build and dependency management |
 | WebDriverManager | Browser driver management |
 | ExtentReports | HTML test reporting |
-| Git & GitHub | Version control and repository management |
+| Git & GitHub | Version control and project hosting |
 
----
-
-## Test Coverage
+## 🧪 Test Coverage
 
 | Test Scenario | Testing Type |
 |---|---|
@@ -84,9 +115,18 @@ The following screenshots demonstrate the application's complete shopping workfl
 | Checkout Information Validation | Manual |
 | Order Confirmation Verification | Manual |
 
----
+## 🏗️ Project Architecture
 
-## Project Structure
+QualityForge follows the Page Object Model (POM) design pattern to separate page-specific elements and actions from test scripts.
+
+- **Base:** Handles common test setup and browser initialization.
+- **Pages:** Contains page classes and reusable web interactions.
+- **Tests:** Contains automated test scenarios.
+- **Manual-Testing:** Stores manual test documentation.
+- **Screenshots:** Stores application screenshots used as testing evidence.
+- **Reports:** Stores generated test execution reports.
+
+## 📂 Project Structure
 
 ```text
 QualityForge-Ecommerce-Test-Automation/
@@ -109,11 +149,13 @@ QualityForge-Ecommerce-Test-Automation/
 │   └── test/java/com/testpro/
 │       ├── base/
 │       │   └── BaseTest.java
+│       │
 │       ├── pages/
 │       │   ├── LoginPage.java
 │       │   ├── InventoryPage.java
 │       │   ├── CartPage.java
 │       │   └── CheckoutPage.java
+│       │
 │       └── tests/
 │           ├── LoginTests.java
 │           ├── CartTests.java
@@ -127,69 +169,65 @@ QualityForge-Ecommerce-Test-Automation/
 └── README.md
 ```
 
----
+## ⚙️ Prerequisites
 
-## Prerequisites
+Install the following before running the project:
 
-Install the following:
+- Java Development Kit (JDK) 17
+- Apache Maven
+- Google Chrome
+- Visual Studio Code, Eclipse, or another Java IDE
 
-1. Java Development Kit (JDK) 17
-2. Apache Maven
-3. Google Chrome
-4. Visual Studio Code, Eclipse, or another Java IDE
-
-Verify the installations:
+Verify your installations:
 
 ```bash
 java -version
 mvn -version
 ```
 
----
+## ▶️ How to Run the Automation Tests
 
-## How to Run the Automation Tests
-
-### Step 1: Clone the repository
+**Step 1: Clone the repository**
 
 ```bash
 git clone https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation.git
 ```
 
-### Step 2: Navigate to the project directory
+**Step 2: Navigate to the project directory**
 
 ```bash
 cd qualityforge-ecommerce-test-automation
 ```
 
-### Step 3: Execute the automation test suite
+**Step 3: Execute the automation test suite**
 
 ```bash
 mvn clean test
 ```
 
-Maven downloads the required dependencies and executes the TestNG test suite.
+Maven downloads the required dependencies and executes the configured TestNG test suite.
 
-Google Chrome launches automatically during browser-based test execution, provided the browser and driver setup are working correctly.
+Google Chrome launches during browser-based test execution, provided the browser and driver setup are working correctly.
 
----
+## 📊 Test Reports
 
-## Test Reports
+QualityForge integrates ExtentReports to generate HTML reports for reviewing test execution results.
 
-After test execution, check the generated HTML report:
+After executing the test suite, check the configured report location:
 
 ```text
 reports/TestPro-Report.html
 ```
 
-Open the HTML report in a browser to review test execution results.
+Open the generated HTML report in a browser to review the test execution details.
 
 Failure screenshots are saved in the reports directory when supported by the test implementation.
 
----
+*Note: Report generation and screenshot availability depend on the current test configuration and execution.*
 
-## Manual Testing Documentation
+## 📁 Manual Testing Documentation
 
-The `Manual-Testing` folder contains:
+The `Manual-Testing` folder contains the following documents:
 
 | Document | Description |
 |---|---|
@@ -198,41 +236,20 @@ The `Manual-Testing` folder contains:
 | Test-Cases.csv | Detailed test steps and expected results |
 | Bug-Report-Template.md | Structured defect reporting format |
 
----
+## 🔐 Test Credentials
 
-## Test Credentials
+SauceDemo provides public practice credentials:
 
-SauceDemo public practice application credentials:
-
-```text
-Username: standard_user
-Password: secret_sauce
-```
+| Field | Value |
+|---|---|
+| Application | https://www.saucedemo.com/ |
+| Username | `standard_user` |
+| Password | `secret_sauce` |
 
 These credentials are intended exclusively for the public SauceDemo practice application.
 
----
-
-## Future Enhancements
+## 🚀 Future Enhancements
 
 - Data-driven testing using TestNG DataProvider.
 - Cross-browser testing with Firefox and Edge.
-- CI/CD integration using GitHub Actions.
-- API testing using REST Assured.
-- Accessibility testing.
-
----
-
-## Author
-
-**Krithika D P**
-
-- **GitHub:** [Krithikadp759](https://github.com/Krithikadp759)
-- **LinkedIn:** [Krithika D P](https://www.linkedin.com/in/krithika-d-p-850123257/)
-- **Portfolio:** [Krithika AI Soul](https://krithika-ai-soul.lovable.app/)
-
-**Project Repository:** [QualityForge – E-Commerce Manual & Automation Testing](https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation)
-
----
-
-*This project was developed for learning and portfolio demonstration. Test execution results depend on the availability and current behaviour of the public demo application.*
+- CI/CD
